@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dome</title>
+    <style>
+    body{
+        background-color: black;
+    }
+    p{
+        color: red;
+        box-shadow: 10px -30px 100px red;
+    }
+    video {
+    filter: brightness(30%);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+ 
+    animation: blurAnim 4s ease-in-out ;
+}
+@keyframes blurAnim{
+    0%{
+        filter: brightness(30%) blur(0px);
+    }
+    50%{
+        filter: brightness(30%) blur(12px);
+    }
+    100%{
+        filter: brightness(30%) blur(0px);
+    }
+}
+
+
+    .container{
+        width: 950px;
+        height: 350px;
+        right: 10px;
+        bottom: -150px;
+        position: relative;
+
+    }
+    
+    .feliz{
+        position: absolute;
+        right: 258px;
+        bottom: 130px;
+
+    }
+    .primera{
+        position: absolute;
+        right: 250px;
+        bottom: 0;
+
+    }
+    .segunda{
+        position: absolute;
+        right: 215px;
+        bottom: 15px;
+    }
+    .tercera{
+        position: absolute;
+        right: 215px;
+        bottom: 25px;
+    }
+    .cuarta{
+        position: absolute;
+        right: 205px;
+        bottom: 35px;
+    }
+    .quinta{
+        position: absolute;
+        right: 190px;
+        bottom: 45px;
+    }
+    .sexta{
+        position: absolute;
+        right: 175px;
+        bottom: 60px;
+    }
+    .septima{
+        position: absolute;
+        right: 160px;
+        bottom: 75px;
+    }
+    .octava{
+        position: absolute;
+        right: 145px;
+        bottom: 90px;
+    }
+    .novena{
+        position: absolute;
+        right: 140px;
+        bottom: 105px;
+    }
+    .decima{
+        position: absolute;
+        right: 125px;
+        bottom: 120px;
+    }
+    .decima1{
+        position: absolute;
+        right: 110px;
+        bottom: 135px;
+    }
+    .decima2{
+        position: absolute;
+        right: 100px;
+        bottom: 150px;
+    }
+    .decima3{
+        position: absolute;
+        right: 100px;
+        bottom: 165px;
+    }
+    .decima4{
+        position: absolute;
+        right: 100px;
+        bottom: 165px;
+    }
+    .decima5{
+        position: absolute;
+        right: 100px;
+        bottom: 180px;
+    }
+    .decima6{
+        position: absolute;
+        right: 105px;
+        bottom: 195px;
+    }
+    .decima7{
+        position: absolute;
+        right: 110px;
+        bottom: 210px;
+    }
+    .decima8{
+        position: absolute;
+        right: 120px;
+        bottom: 225px;
+    }.decima9{
+        position: absolute;
+        right: 130px;
+        bottom: 235px;
+   }.vigesima{
+        position: absolute;
+        right: 140px;
+        bottom: 245px;
+    }.vigesima1{
+        position: absolute;
+        right: 153px;
+        bottom: 255px;
+    }.vigesima2{
+        position: absolute;
+        right: 195px;
+        bottom: 238px;
+    }.vigesima3{
+        position: absolute;
+        right: 10px;
+        bottom: 230px;
+    }.vigesima4{
+        position: absolute;
+        right: 211px;
+        bottom: 220px;
+
+
+    }.primera-{
+        position: absolute;
+        right: 250px;
+        bottom: 0;
+
+    }
+    .segunda-{
+        position: absolute;
+        right: 280px;
+        bottom: 15px;
+    }
+    .tercera-{
+        position: absolute;
+        right: 250px;
+        bottom: 25px;
+    }
+    .cuarta-{
+        position: absolute;
+        right: 300px;
+        bottom: 35px;
+    }
+    .quinta-{
+        position: absolute;
+        right: 300px;
+        bottom: 45px;
+    }
+    .sexta-{
+        position: absolute;
+        right: 330px;
+        bottom: 60px;
+    }
+    .septima-{
+        position: absolute;
+        right: 310px;
+        bottom: 75px;
+    }
+    .octava-{
+        position: absolute;
+        right: 330px;
+        bottom: 90px;
+    }
+    .novena-{
+        position: absolute;
+        right: 340px;
+        bottom: 105px;
+    }
+    .decima-{
+        position: absolute;
+        right: 360px;
+        bottom: 120px;
+    }
+    .decima-1{
+        position: absolute;
+        right: 380px;
+        bottom: 135px;
+    }
+    .decima-2{
+        position: absolute;
+        right: 380px;
+        bottom: 150px;
+    }
+    .decima-3{
+        position: absolute;
+        right: 400px;
+        bottom: 165px;
+    }
+    .decima-4{
+        position: absolute;
+        right: 415px;
+        bottom: 165px;
+    }
+    .decima-5{
+        position: absolute;
+        right: 390px;
+        bottom: 180px;
+    }
+    .decima-6{
+        position: absolute;
+        right: 405px;
+        bottom: 195px;
+    }
+    .decima-7{
+        position: absolute;
+        right: 405px;
+        bottom: 210px;
+    }
+    .decima-8{
+        position: absolute;
+        right: 390px;
+        bottom: 225px;
+    }.decima-9{
+        position: absolute;
+        right: 350px;
+        bottom: 235px;
+    }.vigesima-{
+        position: absolute;
+        right: 360px;
+        bottom: 245px;
+    }.vigesima-1{
+        position: absolute;
+        right: 330px;
+        bottom: 255px;
+    }.vigesima-2{
+        position: absolute;
+        right: 300px;
+        bottom: 238px;
+    }.vigesima-3{
+        position: absolute;
+        right: 290px;
+        bottom: 230px;
+    }.vigesima-4{
+        position: absolute;
+        right: 279px;
+        bottom: 220px;
+    }.vigesima-6{
+        position: absolute;
+        right: 230px;
+        bottom: 210px;
+    }
+    p{
+        animation: latiendo 0.6s linear infinite;
+    }
+    
+.scene{
+    position: relative;
+    z-index: 1;
+
+    animation: blurAnim 4s ease-in-out forwards;
+}
+    @keyframes latiendo{
+        0%{
+            transform:scale(1.4);
+        }
+        80%{
+            transform: scale(1.6);
+        }
+    }
+@keyframes blurAnim{
+    0%{
+        filter: blur(0px);
+    }
+    50%{
+        filter: blur(10px);
+    }
+    100%{
+        filter: blur(0px);
+    }
+}
+
+</style>
+</head>
+
+<body>
+    
+    <section class="hero">
+    <div>
+        <div class="loader">
+
+  </div>
+  <div class="scene">
+    <div class="container">
+        <p class="feliz"> DOME</p>
+<div class="blur"></div>
+        <p class="primera">Feliz</p>
+        <p class="segunda">Unica</p>
+        <p class="tercera">Maravillosa</p>
+        <p class="cuarta">Alegre</p>
+        <p class="quinta">Educada</p>
+        <p class="sexta">Linda</p>
+        <p class="septima">Carismatica</p>
+        <p class="octava">Importante</p>
+        <p class="novena">Interesante</p>
+        <p class="decima">Señorita</p>
+        <p class="decima1">Cariñosa</p>
+        <p class="decima2">100%linda</p>
+        <p class="decima4">buena</p>
+        <p class="decima5">simpatica</p>
+        <p class="decima6">Dulce</p>
+        <p class="decima7">Pura</p>
+        <p class="decima8">Sabia</p>
+        <p class="decima9">sonriente</p>
+        <p class="vigesima">Dama</p>
+        <p class="vigesima1">Princesa</p>
+        <p class="vigesima2">Reina</p>
+        <p class="vigesima4">Sana</p>
+    
+
+        <p class="primera-">Feliz</p>
+        <p class="segunda-">Unica</p>
+        <p class="tercera-">Maravillosa</p>
+        <p class="cuarta-">Alegre</p>
+        <p class="quinta-">Educada</p>
+        <p class="sexta-">Linda</p>
+        <p class="septima-">Carismatica</p>
+        <p class="octava-">Importante</p>
+        <p class="novena-">Interesante</p>
+        <p class="decima-">Señorita</p>
+        <p class="decima-1">Cariñosa</p>
+        <p class="decima-2">100%linda</p>
+
+        <p class="decima-4">buena</p>
+        <p class="decima-5">simpatica</p>
+        <p class="decima-6">Dulce</p>
+        <p class="decima-7">Pura</p>
+        <p class="decima-8">Sabia</p>
+        <p class="decima-9">sonriente</p>
+        <p class="vigesima-">Dama</p>
+        <p class="vigesima-1">Princesa</p>
+        <p class="vigesima-2">Reina</p>
+        <p class="vigesima-4">Sana</p>
+    
+        <p class="vigesima-6">Increible</p>
+        <button onclick="playMusic()">🎵</button>
+<button onclick="pauseMusic()">⏸</button>
+    </div>
+</div>
+<video autoplay muted loop playsinline>
+  <source src="YTDown.com_YouTube_No-Copyright-Videos-Motion-Graphics-Back_Media_2HzcTCUqAEw_001_1080p.mp4" type="video/mp4">
+</video>
+  <audio id="musica" loop>
+    <source src="Boggle.mp3" type="audio/mp3">
+
+</audio>
+
+<script>
+function playMusic(){
+    document.getElementById('musica').play();
+}
+
+function pauseMusic(){
+    document.getElementById('musica').pause();
+}
+</script>      
+   
+</body>
+</html>

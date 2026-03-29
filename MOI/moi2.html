@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOME</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    color:black;
+}
+    .dome{
+         height:100vh;
+
+  background:
+  linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.7)), 
+  url("istockphoto-1442792926-612x612.jpg");
+  image-rendering: auto;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+    
+    }
+    .titulo:hover{
+  transform:scale(1.1);
+}
+
+@keyframes mover{
+  to{
+    background-position-x: -500px;
+  }
+}
+.titulo:active{
+  transform:scale(0.95);
+}
+    .loader {
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  animation: desaparecer 1s ease forwards;
+  animation-delay: 2s;
+
+}
+@keyframes glow{
+  from{
+    text-shadow:0 0 10px #ff00ff;
+  }
+  to{
+    text-shadow:0 0 30px #ff0000;
+  }
+}
+.loader img {
+  width: 120px;
+  opacity: 0;
+  filter: blur(10px);
+
+  animation: logoAnim 4s ease forwards;
+}
+.contenido {
+  opacity: 0;
+  filter: blur(10px);
+  transform: translateY(20px);
+
+  animation: mostrarContenido 4s ease forwards;
+  animation-delay: 2s;
+}
+@keyframes logoAnim {
+  0% {
+    opacity: 0;
+    filter: blur(10px);
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: scale(1);
+  }
+}
+
+@keyframes desaparecer {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+    h1{
+        font-family: "Noto Sans", sans-serif;
+  background-image: url(hombre-chica-enamorados-arte-pixeles-8-bits-patron-punto-cruz-ilustracion-vectorial_614713-1747.avif);
+  background-size: cover;
+  background-clip: text;
+  color:transparent;
+  animation: animate 20s linear infinite;
+  font-size: 5vw;
+    }
+    @keyframes animate{
+  to{
+    background-position-x: -500px ;
+  }
+  
+}
+@keyframes mostrarContenido {
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
+   .dome h1{
+    
+    font-size:60px;
+    font-weight:700;
+
+    }
+
+.hero h1{
+    font-size:60px;
+    font-weight:700;
+}
+.heart {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: red;
+    transform: rotate(45deg);
+    animation: flotar 6s linear infinite;
+}
+
+.heart::before,
+.heart::after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: red;
+    border-radius: 50%;
+}
+
+.heart::before {
+    top: -10px;
+    left: 0;
+}
+
+.heart::after {
+    left: -10px;
+    top: 0;
+}
+
+
+.section{
+    padding:100px 80px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:32px;
+}
+
+.section-title p{
+    color:#888;
+    margin-top:10px;
+}
+
+.cars{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.card{
+    background-image: url(istockphoto-1442792926-612x612.jpg);
+    border-radius:12px;
+    overflow:hidden;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+    justify-content: center;
+  align-items: center;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid #222;
+    color:#666;
+}
+@keyframes flotar {
+    0% {
+        transform: translateY(0) rotate(45deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-800px) rotate(45deg);
+        opacity: 0;
+    }
+}
+.titulo{
+  font-family: "Noto Sans", sans-serif;
+  font-size: 60px;
+  font-weight: 700;
+
+  text-decoration: none;
+  cursor: pointer;
+
+  background-image: url(istockphoto-1299058591-612x612.jpg);
+  background-size: cover;
+  background-clip: text;
+  color: transparent;
+animation: mover 15s linear infinite, glow 2s ease-in-out infinite alternate;
+
+
+  transition: 0.3s;
+}
+
+.titulo:hover{
+  transform: scale(1.1);
+}
+</style>
+<body>
+    
+<section class="hero">
+    <div>
+        <div class="loader">
+    <img src="flores.jpg" alt="Logo">
+  </div>
+  <div class="contenido">
+    <div class="dome">
+        <a href="dome.html" class="titulo">DOMENICA</a>
+    <div class="heart" style="left:10%; animation-duration:5s;"></div>
+<div class="heart" style="left:20%; animation-duration:6s;"></div>
+<div class="heart" style="left:30%; animation-duration:4s;"></div>
+<div class="heart" style="left:40%; animation-duration:7s;"></div>
+<div class="heart" style="left:50%; animation-duration:5s;"></div>
+<div class="heart" style="left:60%; animation-duration:6s;"></div>
+<div class="heart" style="left:70%; animation-duration:4s;"></div>
+<div class="heart" style="left:80%; animation-duration:7s;"></div>
+<div class="heart" style="left:90%; animation-duration:5s;"></div>
+
+    </div>
+    </div>
+    </div>
+</section>
+
+</body>
+</html>
